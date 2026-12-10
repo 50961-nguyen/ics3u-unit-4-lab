@@ -1,18 +1,20 @@
-# Unit 3 Lab - Summer Camp Letter
+# Unit 4 Lab - Holiday Letter
 
 ## Background Story
-Campers at Sunny Pines Summer Camp have been writing letters home to their families, but the camp's ancient printing machine has a quirky feature! Depending on the number of characters in each line, the text transforms in different ways. Your job is to help the campers predict how their letters will look after going through the printing machine.
+Over the winter holidays, families send letters to the people they love, but the old family printing machine has a magical feature! 
+
+Depending on the number of characters in each line, the text transforms in different ways. Your job is to help the family predict how their holiday letter will look after going through the printing machine.
 
 ---
 
 ## BRONZE TIER (Maximum 70%)
 
 ### Task
-Read and display the contents of a Christmas letter.
+Read and display the contents of a holiday letter.
 
 ### Instructions
 1. Create a `main()` function
-2. Read the file `camp_letter.txt`
+2. Read the file `holiday_letter.txt`
 3. Print the entire contents to the console
 
 ### Expected Output
@@ -50,7 +52,7 @@ Build on Silver by writing the transformed letter to a new file.
 
 ### Instructions
 1. **Complete everything from Bronze and Silver Tiers first**
-2. Modify your `main()` function to write the transformed letter to a new file called `transformed_camp_letter.txt`
+2. Modify your `main()` function to write the transformed letter to a new file called `transformed_holiday_letter.txt`
 3. After writing the file, print a success message to the console
 
 ---
@@ -95,31 +97,27 @@ if __name__ == "__main__":
 
 ---
 
-## Input File: `camp_letter.txt`
+## Input File: `holiday_letter.txt`
 
 ```
-Dear Mom and Dad,
+Dear Grandma and Grandpa,
 
-Camp is so much fun this summer!
-I have made so many new friends here.
-Our cabin is right beside the big lake,
-We go swimming every single morning.
-The counselors are really nice and funny,
+The snow keeps falling on our street,
+We hung the stockings by the fire,
+Happy holidays from all of us!
 
-We roasted marshmallows around the campfire!
-Yesterday we hiked up to the waterfall.
-We are doing arts and crafts every day,
-I painted a picture just for you both.
-Remember to write me back real soon!
+Grandpa lit the fireplace tonight,
+Cousins built a snowman,
+We sipped cocoa by the tree
+Snow fell all night long!
+We baked gingerbread cookies all day,
 
-On Friday night we have a talent show,
-Everyone is practicing their acts now.
-I learned to paddle a canoe by myself,
-And caught a fish down by the old dock.
-Sunny Pines is the best camp ever!
+Dad hung the sparkling lights
+Mom sang carols in the kitchen,
+Grandpa told us funny stories by the fire!
 
-With love and sunshine,
-Your Camper
+With warm wishes,
+Love, Your Grandchild
 ```
 
 ---
@@ -127,26 +125,22 @@ Your Camper
 ## Output File: `teacher_output.txt`
 
 ```
-Dear Mom and Dad,
+dear grandma and grandpa,
 
-CAMP IS SO MUCH FUN THIS SUMMER!
-i have made so many new friends here.
-Our cabin is right beside the big lake,
-we go swimming every single morning.
-THE COUNSELORS ARE REALLY NICE AND FUNNY,
+The snow keeps falling on our street,
+we hung the stockings by the fire,
+HAPPY HOLIDAYS FROM ALL OF US!
 
-We Roasted Marshmallows Around The Campfire!
-yesterday we hiked up to the waterfall.
-WE ARE DOING ARTS AND CRAFTS EVERY DAY,
-I painted a picture just for you both.
-remember to write me back real soon!
+GRANDPA LIT THE FIREPLACE TONIGHT,
+cousins built a snowman,
+We sipped cocoa by the tree
+snow fell all night long!
+We baked gingerbread cookies all day,
 
-On Friday Night We Have A Talent Show,
-everyone is practicing their acts now.
-I learned to paddle a canoe by myself,
-AND CAUGHT A FISH DOWN BY THE OLD DOCK.
-Sunny Pines Is The Best Camp Ever!
+DAD HUNG THE SPARKLING LIGHTS
+Mom sang carols in the kitchen,
+Grandpa Told Us Funny Stories By The Fire!
 
-WITH LOVE AND SUNSHINE,
-Your Camper
+WITH WARM WISHES,
+Love, Your Grandchild
 ```

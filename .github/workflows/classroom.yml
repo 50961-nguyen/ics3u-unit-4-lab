@@ -1,0 +1,46 @@
+name: Autograding Tests
+
+on:
+  push:
+  repository_dispatch:
+  workflow_dispatch:
+
+permissions:
+  checks: write
+  actions: read
+  contents: read
+
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pytest
+        run: python -m pip install --upgrade pip pytest
+
+      - name: Grade lab
+        id: lab
+        env:
+          AUTOGRADE_RESULT_PATH: ${{ runner.temp }}/lab_result.json
+        run: |
+          rm -f "$AUTOGRADE_RESULT_PATH"
+          python -m pytest test_unit_4_lab.py -v || true
+          if [ ! -f "$AUTOGRADE_RESULT_PATH" ]; then
+            echo '{"version":1,"status":"fail","max_score":100,"tests":[{"name":"lab file","status":"fail","score":0,"message":"No unit<N>_lab_<bronze|silver|gold>.py file was found or it could not be loaded."}]}' > "$AUTOGRADE_RESULT_PATH"
+          fi
+          echo "result=$(base64 -w0 "$AUTOGRADE_RESULT_PATH")" >> "$GITHUB_OUTPUT"
+
+      - name: Autograding reporter
+        uses: cs-plus-plus/autograding-grading-reporter@v1
+        env:
+          LAB_RESULTS: ${{ steps.lab.outputs.result }}
+        with:
+          runners: lab
